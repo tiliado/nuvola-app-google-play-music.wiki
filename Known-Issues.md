@@ -1,4 +1,4 @@
-This page describes long time issues that have not been fixed yet and often requires fixing a third-party library first.
+This page describes long time issues that have not been fixed yet and often require fixing a third-party library first.
 
 Main content of window does not load after logging in
 -----------------------------------------------------
