@@ -1,3 +1,3 @@
-[Known Isues](./Known-Issues)
+[Known Issues](./Known-Issues)
 
 
