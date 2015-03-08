@@ -18,7 +18,7 @@ The main content doesn't sometimes load properly on some systems. It was find ou
 Similar Artist Pictures on Album Pages are stretched
 ---------------------------------------------------
 
-*Status: Bug report forwarded to the WebKitGtk developers, waiting for the fix.*
+*Status: The problem seems to be fixed in libwebkitgtk-3.0.0 version 2.4.8-1.*
 
 If you are on an album page and Google Music shows related/similar artists at the bottom, their images are vertically stretched to the full size of the Nuvola Player's window. The error happens only on album pages. If you look at an artist page, the related artist pictures looks fine.
 
