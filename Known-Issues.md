@@ -2,6 +2,7 @@ This page describes long time issues that have not been fixed yet and often requ
 
 * [Main content of window does not load after logging in](#main-content-of-window-does-not-load-after-logging-in)
 * [Similar Artist Pictures on Album Pages are stretched](#similar-artist-pictures-on-album-pages-are-stretched)
+* [Missing HiDPI support](#user-content-missing-hidpi-support)
 
 Main content of window does not load after logging in
 -----------------------------------------------------
@@ -26,3 +27,14 @@ If you are on an album page and Google Music shows related/similar artists at th
 
 * [Nuvola Player bug report](https://github.com/tiliado/nuvolaplayer/issues/72)
 * [WebKitGTK+ bug report](https://bugs.webkit.org/show_bug.cgi?id=140823)
+
+
+Missing HiDPI support
+---------------------
+
+*Status: Upstream bug tracker already contains bug report for this issue, waiting for the fix.*
+
+Report from user: 'When it first starts loading Google Play Music, it uses the retina imagery (visible in the Google play logo in the top left), but by the time it starts loading the progress bar, it goes back to the "correct size but blurry" behavior.'
+
+* [Nuvola Player bug report](https://github.com/tiliado/nuvolaplayer/issues/92)
+* [WebKitGTK+ bug report](https://bugs.webkit.org/show_bug.cgi?id=141782)
