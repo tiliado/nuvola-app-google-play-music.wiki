@@ -1,8 +1,22 @@
 This page describes long time issues that have not been fixed yet and often require fixing a third-party library first.
 
+* [Scrolling through the playlist queue doesn't work with WebKitGtk 2.4.8](#scrolling-through-the-playlist-queue-doesnt-work-with-webkitgtk-248)
 * [Main content of window does not load after logging in](#main-content-of-window-does-not-load-after-logging-in)
 * [Similar Artist Pictures on Album Pages are stretched](#similar-artist-pictures-on-album-pages-are-stretched)
 * [Missing HiDPI support](#user-content-missing-hidpi-support)
+
+Scrolling through the playlist queue doesn't work with WebKitGtk 2.4.8
+----------------------------------------------------------------------
+
+* **Affected systems:** All systems with **WebKitGtk 2.4.8**, e.g. *Ubuntu 14.04 LTS Trusty Tahr* and its derivatives including *elemantary OS Freya* and *Linux Mint 17*. 
+* **Fixed in:** The issue seems not to occur in **WebKitGTK 2.6.2** (*Ubuntu 15.04*, *Debian Jessie*, *Fedora 22* and newer).
+* **Recommendation:** Upgrade to WebKitGTK 2.6.2 or newer.
+* **Bug reports:** [tiliado/nuvola-app-google-play-music#10](https://github.com/tiliado/nuvola-app-google-play-music/issues/10) and [tiliado/nuvolaplayer#206](https://github.com/tiliado/nuvolaplayer/issues/206).
+
+
+It is possible to scroll through the main screen, but when the playlist is opened it doesn't get it's own scrollbar and the biggest part of the playlist is outside of the window and can't be reached.
+
+![image](https://cloud.githubusercontent.com/assets/6106225/12769979/b5247506-ca1c-11e5-90bf-ffc965dfd454.png)
 
 Main content of window does not load after logging in
 -----------------------------------------------------
